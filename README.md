@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/SankalpMakol016/dsa-practise/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/SankalpMakol016/dsa-practise/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/SankalpMakol016/dsa-practise/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/SankalpMakol016/dsa-practise/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/SankalpMakol016/dsa-practise/tree/master/0547-number-of-provinces) |
 | [0721-accounts-merge](https://github.com/SankalpMakol016/dsa-practise/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/SankalpMakol016/dsa-practise/tree/master/0733-flood-fill) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/SankalpMakol016/dsa-practise/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/SankalpMakol016/dsa-practise/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/SankalpMakol016/dsa-practise/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/SankalpMakol016/dsa-practise/tree/master/0226-invert-binary-tree) |
 | [0542-01-matrix](https://github.com/SankalpMakol016/dsa-practise/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/SankalpMakol016/dsa-practise/tree/master/0547-number-of-provinces) |
 | [0721-accounts-merge](https://github.com/SankalpMakol016/dsa-practise/tree/master/0721-accounts-merge) |
@@ -492,9 +494,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/SankalpMakol016/dsa-practise/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/SankalpMakol016/dsa-practise/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/SankalpMakol016/dsa-practise/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/SankalpMakol016/dsa-practise/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/SankalpMakol016/dsa-practise/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0226-invert-binary-tree](https://github.com/SankalpMakol016/dsa-practise/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
