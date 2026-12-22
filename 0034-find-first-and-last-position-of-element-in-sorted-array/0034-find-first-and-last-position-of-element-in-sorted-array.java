@@ -1,30 +1,38 @@
 class Solution {
     public int[] searchRange(int[] nums, int target) {
-        int[] ans = {-1,-1};
-        int start = search(nums,target,true);
-        int end = search(nums,target,false);
-        ans[0] = start;
-        ans[1] = end;
-        return ans;
+        int first = lowerBound(nums, target);
+        int last = UpperBound(nums, target)-1;
+        int n = nums.length;
+        if(first!=n && last!=n && nums[first]==target && nums[last]==target){
+            return new int[]{first,last};
+        }else{
+            return new int[]{-1,-1};
+        }
     }
-    int search (int[]nums,int target,boolean findstartindex){
-        int ans=-1;
-        int start = 0;
-        int end = nums.length -1;
-        while(start<=end){
-            int mid = start + (end-start)/2;
-            if(target < nums[mid]){
-                end = mid -1 ;
-            }else if(target>nums[mid]){
-                start = mid + 1;
+    public int lowerBound(int[]nums,int target){
+        int low=0;
+        int high = nums.length-1;
+        while(low<=high){
+            int mid = low + (high-low)/2;
+            if(nums[mid]>= target){
+                high = mid-1;
             }else{
-                ans = mid;
-                if(findstartindex){
-                    end = mid - 1;
-                }else{
-                    start = mid + 1;
-                }
+                low = mid+1;
             }
-        }return ans;
+        }
+        return low;
+    }
+    public int UpperBound(int[]nums,int target){
+        int low=0;
+        int high = nums.length-1;
+        while(low<=high){
+            int mid = low + (high-low)/2;
+            if(nums[mid]> target){
+                high = mid-1;
+            }else{
+                low = mid+1;
+            }
+        }
+        return low;
     }
 }
