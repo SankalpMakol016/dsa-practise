@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/SankalpMakol016/dsa-practise/tree/master/0542-01-matrix) |
 | [0605-can-place-flowers](https://github.com/SankalpMakol016/dsa-practise/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/SankalpMakol016/dsa-practise/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/SankalpMakol016/dsa-practise/tree/master/0704-binary-search) |
 | [0721-accounts-merge](https://github.com/SankalpMakol016/dsa-practise/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/SankalpMakol016/dsa-practise/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/SankalpMakol016/dsa-practise/tree/master/0735-asteroid-collision) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SankalpMakol016/dsa-practise/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/SankalpMakol016/dsa-practise/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/SankalpMakol016/dsa-practise/tree/master/0633-sum-of-square-numbers) |
+| [0704-binary-search](https://github.com/SankalpMakol016/dsa-practise/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/SankalpMakol016/dsa-practise/tree/master/1004-max-consecutive-ones-iii) |
 | [1631-path-with-minimum-effort](https://github.com/SankalpMakol016/dsa-practise/tree/master/1631-path-with-minimum-effort) |
 ## Divide and Conquer
